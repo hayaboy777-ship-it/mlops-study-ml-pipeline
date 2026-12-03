@@ -71,7 +71,7 @@ select '{{ params.base_day }}' as base_dt
       ,a.education
       ,a.self_employed
   from mlops.cust_info a
- where a.base_dt = '20231130'
+ where a.base_dt = '20251231'
 ;
 
 /** mlops.family_info */
@@ -92,7 +92,7 @@ select '{{ params.base_day }}' as base_dt
       ,a.family_cust_id
       ,a.living_together
   from mlops.family_info a
- where a.base_dt = '20231130'
+ where a.base_dt = '20251231'
 ;
 
 
